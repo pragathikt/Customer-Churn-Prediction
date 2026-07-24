@@ -114,7 +114,7 @@ if menu == "Home":
 
 elif menu == "Insights":
 
-    st.title("Business Insights")
+    st.title("Business Insight")
 
     st.success(
         "Customers with lower credit scores and higher ages tend to churn more."
